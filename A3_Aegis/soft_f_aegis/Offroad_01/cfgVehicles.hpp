@@ -191,19 +191,19 @@ class CfgVehicles
 		};
 		textureList[] =
 		{
-			Guerilla_01,1,
-			Guerilla_02,1,
-			Guerilla_03,1,
-			Guerilla_04,1,
-			Guerilla_05,1,
-			Guerilla_06,1,
-			Guerilla_07,1,
-			Guerilla_08,1,
-			Guerilla_09,1,
-			Guerilla_10,1,
-			Guerilla_11,1,
-			Guerilla_12,1,
-			Guerilla_13,1
+			Guerrilla_01,1,
+			Guerrilla_02,1,
+			Guerrilla_03,1,
+			Guerrilla_04,1,
+			Guerrilla_05,1,
+			Guerrilla_06,1,
+			Guerrilla_07,1,
+			Guerrilla_08,1,
+			Guerrilla_09,1,
+			Guerrilla_10,1,
+			Guerrilla_11,1,
+			Guerrilla_12,1,
+			Guerrilla_13,1
 		};
 	};
 	class Offroad_01_military_base_F: Offroad_01_base_F
@@ -383,19 +383,19 @@ class CfgVehicles
 		};
 		textureList[] =
 		{
-			Guerilla_01,1,
-			Guerilla_02,1,
-			Guerilla_03,1,
-			Guerilla_04,1,
-			Guerilla_05,1,
-			Guerilla_06,1,
-			Guerilla_07,1,
-			Guerilla_08,1,
-			Guerilla_09,1,
-			Guerilla_10,1,
-			Guerilla_11,1,
-			Guerilla_12,1,
-			Guerilla_13,1
+			Guerrilla_01,1,
+			Guerrilla_02,1,
+			Guerrilla_03,1,
+			Guerrilla_04,1,
+			Guerrilla_05,1,
+			Guerrilla_06,1,
+			Guerrilla_07,1,
+			Guerrilla_08,1,
+			Guerrilla_09,1,
+			Guerrilla_10,1,
+			Guerrilla_11,1,
+			Guerrilla_12,1,
+			Guerrilla_13,1
 		};
 	};
 	class Offroad_01_armed_base_F: Offroad_01_military_base_F
